@@ -1,9 +1,0 @@
-pyproject.toml
-src/codegraph/__init__.py
-src/codegraph/walker.py
-src/codegraph.egg-info/PKG-INFO
-src/codegraph.egg-info/SOURCES.txt
-src/codegraph.egg-info/dependency_links.txt
-src/codegraph.egg-info/requires.txt
-src/codegraph.egg-info/top_level.txt
-tests/test_walker.py
