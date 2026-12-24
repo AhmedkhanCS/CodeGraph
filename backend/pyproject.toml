@@ -9,3 +9,6 @@ requires-python = ">=3.12"
 
 [project.optional-dependencies]
 dev = ["pytest"]
+
+[project.scripts]
+codegraph = "codegraph.cli:main"
