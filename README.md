@@ -22,3 +22,15 @@ Repo / Webhook ─► API ─► Worker Queue ─► AST Graph + Hybrid Index
                          └──────────────────────┬──────────────────────┘
                                                 ▼
                                      UI (graph, trace, diff)
+
+## How to run (Week 1)
+
+Needs Python 3.12 or newer and Git.
+
+    cd backend
+    py -3.14 -m venv .venv
+    .venv\Scripts\python -m pip install -e ".[dev]"
+    .venv\Scripts\codegraph https://github.com/pallets/click
+    .venv\Scripts\python -m pytest -q
+
+`codegraph <GitHub link>` downloads a project and lists its Python files.
